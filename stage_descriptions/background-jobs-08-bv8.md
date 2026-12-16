@@ -4,7 +4,7 @@ In this stage, you'll add automatic reaping before each prompt.
 
 Up until now, your shell only reaped jobs when the user ran the `jobs` builtin. In this stage, you'll add automatic reaping that happens before every prompt.
 
-Before printing the `$ ` prompt, your shell should:
+Before printing the `$` prompt, your shell should:
 1. Check all background jobs to see if any have exited
 2. Display a `Done` line for each completed job
 3. Remove those jobs from the job table

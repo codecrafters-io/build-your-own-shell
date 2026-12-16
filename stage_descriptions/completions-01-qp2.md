@@ -12,7 +12,7 @@ When the user types a partial command and presses `<TAB>`, your shell should:
 2.  If there is a match, complete the word.
 3.  Add a trailing space so the user can immediately type arguments.
 
-For example, if a user types `ech` and presses tab, your shell should complete it to `echo ` (with a space at the end).
+For example, if a user types `ech` and presses tab, your shell should complete it to `echo` with a space at the end.
 
 ### Tests
 
@@ -33,8 +33,8 @@ $ exit
 ```
 
 The tester will verify that:
-- Pressing tab after `ech` completes to `echo `
-- Pressing tab after `exi` completes to `exit `
+- Pressing tab after `ech` completes to `echo` followed by a space
+- Pressing tab after `exi` completes to `exit` followed by a space
 
 ### Notes
 
