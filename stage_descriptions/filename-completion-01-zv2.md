@@ -47,4 +47,4 @@ The tester will verify that:
 
 - For this stage, you only need to match the prefix against files in the current working directory. We'll implement completion in nested directories in later stages.
 - For this stage, you only need to handle cases of a single matching filename. We'll implement directory completion and multiple completions in later stages.
-- The completion works for any command, not just `cat`. For example, even for a nonexistent command like `xyz`, pressing tab should still complete the argument: `xyz read<TAB>` becomes `xyz readme.txt `.
+- The completion works for any command, not just `cat`. For example, even for a nonexistent command like `xyz`, pressing tab should still complete the argument: `xyz read<TAB>` becomes `xyz readme.txt` followed by a space.

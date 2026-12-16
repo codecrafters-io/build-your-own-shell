@@ -6,7 +6,7 @@ In previous stages, you implemented tab completion for builtin commands (`echo` 
 
 When the user types the beginning of an executable's name and presses `<TAB>`, your shell should complete it to the full executable name.
 
-For example, if `custom_executable` exists in a directory listed in PATH, typing `custom` and pressing tab completes to `custom_executable ` (with a trailing space).
+For example, if `custom_executable` exists in a directory listed in PATH, typing `custom` and pressing tab completes to `custom_executable` with a trailing space.
 
 ### Tests
 

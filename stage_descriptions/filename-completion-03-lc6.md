@@ -52,7 +52,7 @@ $ ls pig/dog/
 ```
 
 The tester will verify that:
-- The first tab after the command (e.g., `ls `) autocompletes to the first directory with a trailing slash.
+- The first tab after the command (e.g., `ls` and a space) autocompletes to the first directory with a trailing slash.
 - The second tab completes to the nested directory with a trailing slash.
 - No trailing space is added after the slashes.
 

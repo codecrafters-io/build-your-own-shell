@@ -25,7 +25,7 @@ Breaking this down:
 - `Running` - The status, padded to 24 characters total. Since "Running" is `7` characters, it's followed by `17` spaces to fill the field
 - `sleep 10 &` - The command that was run
 
-When listing background jobs, the trailing ` &` at the end of the command is optional. Bash includes it to indicate the job was started in the background, but other shells like Zsh omit it.
+When listing background jobs, the trailing space and `&` at the end of the command are optional. Bash includes them to indicate the job was started in the background, but other shells like Zsh omit it.
 
 ### Tests
 
@@ -49,7 +49,7 @@ The tester will verify that:
 - The job number is `[1]`
 - The marker is `+`
 - The status is `Running`
-- The command matches what was run (the trailing ` &` is optional)
+- The command matches what was run (the trailing space and `&` are optional)
 
 ### Notes
 

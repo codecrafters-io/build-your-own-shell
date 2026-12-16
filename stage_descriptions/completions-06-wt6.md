@@ -45,5 +45,5 @@ $ xyz_foo_bar_baz
 The tester will verify that:
 1. After `xyz_`<TAB>, the completion shows `xyz_foo`.
 2. After typing `_` and pressing tab, the completion shows `xyz_foo_bar`.
-3. After typing `_` and pressing tab again, the completion shows `xyz_foo_bar_baz ` with a trailing space.
+3. After typing `_` and pressing tab again, the completion shows `xyz_foo_bar_baz` with a trailing space.
 4. The trailing space only appears when exactly one match remains.

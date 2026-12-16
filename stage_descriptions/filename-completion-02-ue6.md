@@ -22,7 +22,7 @@ When the user presses tab, and the partial filename contains a `/`:
      
    For example, in `path/to/f`, the directory path is `path/to/` and the prefix is `f`
 2. Search the directory path for entries that start with the prefix
-3. If one entry matches, replace the entire partial filename with the full path and add a trailing space (e.g., `path/to/f` becomes `path/to/file.txt `)
+3. If one entry matches, replace the entire partial filename with the full path and add a trailing space (e.g., `path/to/f` becomes `path/to/file.txt` followed by a space)
 
 ### Tests
 
